@@ -1,2 +1,2 @@
-
+# [Import FasterThanTalos in your package](https://github.com/vugi99/onset-FasterThanTalos/wiki/Import-FasterThanTalos-in-your-package)
 # [Client functions](https://github.com/vugi99/onset-FasterThanTalos/wiki/Client-functions)
